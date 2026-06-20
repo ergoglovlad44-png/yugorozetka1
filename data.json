@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Сербская розетка",
+        "description": "Розетка одинарная, без заземления, белая",
+        "price": "$5",
+        "image": "https://mirremonta.md/img/product/26046/1.jpg"
+    },
+    {
+        "title": "Боснийская розетка",
+        "description": "Розетка двойная, без заземления, белая",
+        "price": "$10",
+        "image": "https://mirremonta.md/img/product/26048/1.jpg"
+    },
+    {
+        "title": "Черногорская розетка",
+        "description": "Розетка двойная, с заземлением, белая",
+        "price": "$7",
+        "image": "https://mirremonta.md/img/product/11039/1.jpg"
+    },
+    {
+        "title": "Хорватская розетка",
+        "description": "Розетка двойная, с заземлением, круглая, белая",
+        "price": "$9",
+        "image": "https://mirremonta.md/img/product/35974/1_a.jpg"
+    },
+    {
+        "title": "Македонская розетка",
+        "description": "Розетка двойная, с заземлением, квадратная, белая",
+        "price": "$13",
+        "image": "https://bricomol.md/wp-content/uploads/2021/09/jDRv4p1p-62.jpeg"
+    },
+    {
+        "title": "Словенская розетка",
+        "description": "Розетка двойная, с заземлением, с крышкой, серая",
+        "price": "$15",
+        "image": "https://www.fixmag.ro/userfiles/c5c67397-4a03-4ca8-b4c1-b6ef91d977ec/gallery/prizadubla-2.jpg"
+    }
+]
